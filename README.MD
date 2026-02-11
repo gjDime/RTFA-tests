@@ -31,3 +31,15 @@ This application represents a testing suite for the RTFA project.
 - User joins the event
 - User submits a live quiz response
 - Admin receives real‑time results via SignalR
+
+## How to Run Tests
+
+Install dependencies:
+```bash
+npm install
+```
+
+Run tests:
+```bash
+npx playwright test
+```
