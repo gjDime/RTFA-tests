@@ -1,4 +1,7 @@
-# Test Coverage Summary
+# Real-Time Feedback App - Tests
+This application represents a testing suite for the RTFA project.
+
+## Test Coverage Summary
 
 ## auth.spec.ts
 - User registration
